@@ -21,7 +21,7 @@ jobs:
           BATON_DISABLE_HTTP_CACHE: true
         run: ./baton-freshservice
       - name: Get baton
-        uses: ConductorOne/github-workflows/actions/get-baton@v2
+        uses: ConductorOne/github-workflows/actions/get-baton@v4
       - name: Test grant/revoking groups
         env:
           BATON: ./baton/baton
